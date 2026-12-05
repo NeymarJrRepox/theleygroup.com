@@ -1,0 +1,230 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRANI888 - Akses Cepat</title>
+
+  <link rel="icon" type="image/jpeg" href="https://pixnow.cloud/images/2026/10/20/braniuhg.png">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      min-height:100vh;
+      background: radial-gradient(ellipse at top, #690915 0%, #280308 48%, #0e0104 100%);
+      color:#fff;
+      font-family:Arial, Helvetica, sans-serif;
+      display:flex;
+      justify-content:center;
+    }
+
+    .page{
+      width:100%;
+      max-width:420px;
+      padding:18px;
+    }
+
+
+
+
+    .banner{
+      overflow:hidden;
+      border-radius:16px;
+      border:1px solid #2b2b2b;
+      background:#111;
+      box-shadow:0 12px 30px rgba(0,0,0,.35);
+    }
+
+    .banner img{
+      display:block;
+      width:100%;
+      aspect-ratio:1/1;
+      object-fit:cover;
+    }
+
+    .info{
+      margin-top:16px;
+      background:#121212;
+      border:1px solid #242424;
+      border-radius:16px;
+      padding:16px;
+    }
+
+    .info h1{
+      font-size:20px;
+      line-height:1.3;
+      margin-bottom:8px;
+    }
+
+    .info p{
+      font-size:13px;
+      line-height:1.6;
+      color:#bdbdbd;
+    }
+
+    .buttons{
+      margin-top:16px;
+      display:grid;
+      gap:10px;
+    }
+
+    .btn{
+      display:block;
+      width:100%;
+      padding:15px;
+      text-align:center;
+      text-decoration:none;
+      font-weight:700;
+      border-radius:12px;
+      transition:.2s ease;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg, #c51c32, #8f001b);
+      border:1px solid #ed5165;
+      color:#ffffff;
+      box-shadow:0 0 18px rgba(197,28,50,.3);
+    }
+
+    .btn-secondary{
+      background:#29050c;
+      border:1px solid #bd263e;
+      color:#ffd8df;
+      box-shadow:inset 0 0 12px rgba(197,28,50,.1);
+    }
+
+    .btn:focus-visible{
+      outline:3px solid #ffbdca;
+      outline-offset:3px;
+    }
+
+    .btn:hover{
+      transform:translateY(-1px);
+      opacity:.95;
+    }
+
+    .mini{
+      margin-top:14px;
+      display:flex;
+      justify-content:center;
+      gap:8px;
+      flex-wrap:wrap;
+    }
+
+    .tag{
+      padding:7px 10px;
+      border-radius:999px;
+      background:#151515;
+      border:1px solid #2a2a2a;
+      color:#bdbdbd;
+      font-size:11px;
+    }
+
+    footer{
+      text-align:center;
+      margin-top:22px;
+      color:#666;
+      font-size:10px;
+    }
+  </style>
+
+  <style id="cyber-blood-effects">
+    body { position: relative; isolation: isolate; }
+    .page { position: relative; z-index: 1; }
+    .cyber-blood-sky {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+      background-image: linear-gradient(#dc193215 1px, transparent 1px), linear-gradient(90deg, #dc193215 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .cyber-streak {
+      position: absolute;
+      top: -220px;
+      left: var(--x);
+      width: 3px;
+      height: var(--length);
+      border-radius: 4px;
+      background: linear-gradient(to bottom, transparent, #c51330 65%, #ffc6cf);
+      box-shadow: 0 0 9px #8f001b, 0 0 20px #bd092d77;
+      animation: cyber-fall var(--speed) linear infinite;
+      animation-delay: var(--delay);
+    }
+    .cyber-streak::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: -2px;
+      width: 7px;
+      height: 9px;
+      border-radius: 50%;
+      background: #ffe3e8;
+      box-shadow: 0 0 14px #ed3554;
+    }
+    @keyframes cyber-fall {
+      from { transform: translate3d(0, -30px, 0) rotate(12deg); }
+      to { transform: translate3d(-100px, calc(100vh + 470px), 0) rotate(12deg); }
+    }
+    footer { color: #e9a3b0; }
+    @media (prefers-reduced-motion: reduce) {
+      .cyber-streak { animation: none; display: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="cyber-blood-sky" aria-hidden="true">
+    <span class="cyber-streak" style="--x:5%;--length:90px;--speed:2.6s;--delay:-1.2s"></span>
+    <span class="cyber-streak" style="--x:14%;--length:150px;--speed:3.7s;--delay:-2.8s"></span>
+    <span class="cyber-streak" style="--x:24%;--length:110px;--speed:2.9s;--delay:-0.4s"></span>
+    <span class="cyber-streak" style="--x:34%;--length:180px;--speed:4.1s;--delay:-3.1s"></span>
+    <span class="cyber-streak" style="--x:44%;--length:85px;--speed:2.4s;--delay:-1.8s"></span>
+    <span class="cyber-streak" style="--x:54%;--length:145px;--speed:3.3s;--delay:-0.7s"></span>
+    <span class="cyber-streak" style="--x:64%;--length:120px;--speed:3.9s;--delay:-2.2s"></span>
+    <span class="cyber-streak" style="--x:75%;--length:175px;--speed:2.8s;--delay:-1.6s"></span>
+    <span class="cyber-streak" style="--x:85%;--length:100px;--speed:3.4s;--delay:-2.5s"></span>
+    <span class="cyber-streak" style="--x:96%;--length:140px;--speed:3s;--delay:-0.3s"></span>
+    <span class="cyber-streak" style="--x:109%;--length:190px;--speed:4.3s;--delay:-3.7s"></span>
+  </div>
+  <main class="page">
+
+
+    <section class="banner">
+      <a href="https://brani888.click/holimoli" target="_blank" rel="noopener noreferrer">
+        <img
+          src="https://pixnow.cloud/images/2026/10/20/braniuhg.png"
+          alt="BRANI888"
+        >
+    <section class="buttons">
+      <a class="btn btn-primary"
+         href="https://brani888.click/holimoli"
+         target="_blank"
+         rel="noopener noreferrer">
+        DAFTAR SEKARANG
+      </a>
+
+      <a class="btn btn-secondary"
+         href="https://brani888.click/holimoli"
+         target="_blank"
+         rel="noopener noreferrer">
+        LOGIN SEKARANG
+      </a>
+    </section>
+
+  </main>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"b95abc64f01042178af6ce8a334418e0","r":1}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"8a318aff0ace48059dd37bf97df7aef7","r":1}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"03ff7b0663bf456abf1b30cdce1867e6","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
