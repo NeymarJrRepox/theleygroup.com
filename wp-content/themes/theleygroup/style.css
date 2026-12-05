@@ -1,0 +1,387 @@
+/*
+Theme Name: The Ley Group
+Theme URI: http://www.theleygroup.com
+Description: Custom Theme for The Ley Group
+Version: 1.0
+Author: Cary Scott
+*/
+
+@import "http://www.theleygroup.com/wp-content/themes/theleygroup/style/css/reset.css";
+
+
+/* STRUCTURE 
+============================================================== */
+
+body { background:#fff; }
+#wrapper { margin: 0px auto; width:1024px; }
+#header { width:1024px; height:115px; position:relative; margin: 0px auto; }
+#page { width:1024px; margin: 0px auto; padding:0; }
+#content { float:left; width:664px; padding-right:32px; border-right:4px double #ddd; min-height:550px; margin:40px 0px 40px 40px; }
+#homepage-content { width:944px; margin:45px auto 32px; position:relative; }
+#work-content { width:976px; position:relative; padding:20px 0px 0px 40px; margin-left:-32px; }
+#portfolio-content { width:944px; position:relative; padding:20px 0px 0px 40px; }
+#page-content { min-height:330px; margin-top:22px; margin-bottom:40px; padding-bottom:30px; }
+#sidebar { float:right; width:212px; margin-top:40px; margin-bottom:40px; margin-right:40px; }
+#footer { clear:both; position:relative; width:944px; height:170px; margin: 45px auto 32px; border-top:4px double #ddd; padding:32px 0 0; }
+
+
+/* BASIC ELEMENTS
+============================================================== */
+
+a, a:link, a:visited { color:#7391c7; }
+a:hover, a:focus, a:active { color:#222; }
+p { margin-bottom:13px; }
+ul { margin: 0 0 18px 2.5em; }
+ol { margin: 0 0 8px 2.5em; }
+li {  }
+ul { list-style:disc; }
+ol { list-style-type: decimal; }
+ol ol { list-style:upper-alpha; }
+ol ol ol { list-style:lower-roman; }
+ol ol ol ol { list-style:lower-alpha; }
+ul ul, ol ol, ul ol, ol ul { margin-bottom:0; }
+dl {  }
+dt {  }
+dd {  }
+strong { font-weight: bold; }
+strong.red { color:#991b1f; }
+small { font-size:.9em; }
+small.caption { font-size:.9em; }
+cite, em, i { font-style: italic; }
+pre { font:11px Monaco, monospace; line-height:18px; margin-bottom:18px; }
+code { font:11px Monaco, monospace; }
+abbr, acronym { border-bottom:1px dotted #333; cursor: help; }
+ins { text-decoration:none; }
+sup, sub { height: 0; line-height: 1; vertical-align: baseline; position: relative;}
+sup { bottom: 1ex; }
+sub { top: .5ex; }
+blockquote { margin: 20px 15px 20px 30px; border-left:5px solid #eee; padding:0 0 0 15px; font-style:italic; font-family: Georgia, "Times New Roman", times, serif; font-size:15px; line-height:22px; color:#504c4b; }
+blockquote em, blockquote i, blockquote cite { font-style:normal; font-size:.9em; }
+blockquote.left { float: left; margin-left:0; margin-right:20px; text-align: right; width: 33%; }
+blockquote.right { float: right; margin-left:20px; margin-right:0; text-align: left; width: 33%; }
+.clear { clear:both; } /* Use this class to clear your floated columns */
+.divider { clear:both; display:block; width:100%; height:32px; border-top:4px double #ddd; margin-top:32px; }
+input, textarea, submit { -moz-border-radius: 5px; border-radius: 5px; }
+
+
+/* DEFAULT WORDPRESS 
+============================================================== */
+
+.entry-content img {  }
+.alignleft, img.alignleft { float:left; margin-right:20px; }
+.alignright, img.alignright { float:right; margin-left:20px; }
+.aligncenter, img.aligncenter { margin-left:auto; margin-right:auto; display: block; clear: both; }
+.wp-caption { text-align: center; margin-bottom:18px; }
+.wp-caption img { margin: 0; padding: 0; border: 0 none; }
+.wp-caption p.wp-caption-text { margin: 0; padding:5px; }
+.gallery img { margin:0; }
+.wp-smiley { /* Prevent the smileys from breaking line-height */ max-height:12px; margin:0 !important; }
+
+
+/* HEADER 
+============================================================== */
+
+h1.logo a { display:block; width:252px; height:42px; position:absolute; top:40px; left:40px; background:url(images/ley-group-logo.png) top left no-repeat; text-indent:-3000px; border:none; }
+
+.main-nav { font-weight:bold; position:absolute; right:28px; top:53px; font-size: 12px; }
+ul.main-menu { margin: 0 0 0 0; }
+ul.main-menu li { list-style:none; float:left; display:inline; }
+ul.main-menu li a { color:#333; padding:1px 8px; margin:0 13px 0 0; text-decoration:none; border:none; }
+ul.main-menu li a:hover, ul.menu-item li a:focus { color:#fff; background:#7391c7; -moz-border-radius: 4px; border-radius: 4px; }
+ul.main-menu li.current_page_item a, ul.main-menu li.current_page_parent a { color:#fff; background:#7391c7; -moz-border-radius: 4px; border-radius: 4px; }
+ul.main-menu li.page-item-15.current_page_parent a, ul.main-menu li.page-item-15.current_page_parent a { color:#333; background:#fff; }
+
+
+
+
+/* TYPOGRAPHY 
+============================================================== */
+
+body, input, textarea { color:#666; font: 14px Arial, "Helvetica Neue", Helvetica, sans-serif; font-weight:normal; line-height:1.5em; }
+
+h1,h2,h3,h4,h5,h6 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight:normal; color:#222; line-height:1.2em; }
+h2 { font-size:28px; margin-bottom:20px; }
+h2.tagline { display:block; width:925px; height:102px; background:url(images/tagline.png) top left no-repeat; text-indent:-3000px; }
+.post h2.post-header a { color:#222; text-decoration:none; border:none; font-weight:normal; }
+.post h2.post-header a:hover, .post h2.post-header a:focus { border-bottom:1px dotted #222; }
+h2.target { font-size:16px; line-height:22px; margin-bottom:16px; }
+h2.post-header { min-height:30px; }
+h3 { font-size:20px; margin-bottom:14px; }
+h3.thumb-titles a { font-size:13px; margin-bottom:14px; color:#999; text-decoration:none; }
+h3.thumb-titles a:hover, h3.thumb-titles a:focus { color:#222; }
+h3.highlight { font-size:16px; margin-bottom:14px; line-height:1.4em;}
+h3.archive-title { margin-bottom:50px; }
+#comments h3, #respond h3 { margin:20px 0 40px 0; }
+.news-header h3 { padding-bottom:9px; }
+h4 { font-size:16px; margin-bottom:13px; color:#111; }
+.specialties h4 { margin-top:15px; }
+h4.subtext { font-size:14px; line-height:1.3em; font-weight:normal; margin-bottom:13px; margin-top:-10px; color:#7391c7; }
+
+
+/* HOMEPAGE 
+============================================================== */
+
+.home-info { font-size:18px; display:block; width:700px; height:231px; border-top:4px double #ddd; border-bottom:4px double #ddd; background:url(images/home-info.png) 0px 25px no-repeat; text-indent:-9000px; margin-top:50px; }
+.home-right { display:block; width:700px; float:right; }
+.specialties { display:block; width:700px; margin-top:45px; font-size:12px; line-height:1.6em; }
+.homeowners, .architects, .commercial { display:block; width:212px; float:left; }
+.homeowners p, .architects p, .commercial p { color:#666; }
+.homeowners, .architects { margin-right:32px; }
+.sidebar-home { width:212px; margin-top:65px; }
+.quote { font-size:17px; font-family: 'Droid Serif', Georgia, 'Times New Roman', times, serif; font-style:italic; font-weight:400; color:#aaa; line-height:1.5em; }
+.quote-author { margin-top:15px; font-size:11px; }
+.address { font-family: "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", sans-serif; font-weight: 300; font-size:16px; line-height:1.5em; margin-top:50px; }
+.address strong { font-weight:normal; color:#222; }
+.more-sb { margin-top:20px; clear:left; }
+.more-sb.awards { padding:top:45px; }
+#homepage-content .post .more-sb a, #sidebar .more-sb a { font-family: Arial, Helvetica, sans-serif; background:#7391c7; color:#fff; font-size:11px; font-weight:normal; padding:2px 8px 2px 8px; border-bottom:none; -moz-border-radius: 4px; border-radius: 4px; }
+#homepage-content .post .more-sb a:hover, #sidebar .more-sb a:hover, #homepage-content .post .more-sb a:focus, #sidebar .more-sb a:focus { background:#222; color:#fff; text-decoration:none; }
+.connect { margin-top:30px; font-size:11px; }
+
+.social-icons {  }
+#homepage-content .post .social-icons a { border-bottom:none; }
+
+.twitter { float:left; display:block; width:26px; height:25px; background:url(images/social-icons.png) top left no-repeat; text-indent:-9000px; margin-right:6px; }
+.twitter:hover, .twitter:focus { background:url(images/social-icons.png) bottom left no-repeat; }
+
+.facebook { float:left; display:block; width:26px; height:25px; background:url(images/social-icons.png) -30px 0px no-repeat; text-indent:-9000px; margin-right:6px; }
+.facebook:hover, .facebook:focus { background:url(images/social-icons.png) -30px -27px no-repeat; }
+
+.linkedin { float:left; display:block; width:26px; height:25px; background:url(images/social-icons.png) -93px 0px no-repeat; text-indent:-9000px; margin-right:6px; }
+.linkedin:hover, .linkedin:focus { background:url(images/social-icons.png) -93px -27px no-repeat; }
+
+.rssfeed { float:left; display:block; width:26px; height:25px; background:url(images/social-icons.png) -219px 0px no-repeat; text-indent:-9000px; margin-right:0px; }
+
+.rssfeed:hover, .rssfeed:focus { background:url(images/social-icons.png) -219px -27px no-repeat; }
+
+
+/* SLIDESHOW 
+============================================================== */
+
+.slideshow { position:relative; display:block; width:1024px; height:655px; }
+
+/* The Nivo Slider styles */
+.nivoSlider {position:relative;}
+.nivoSlider img {position:absolute;top:0px;left:0px;}
+.nivoSlider a.nivo-imageLink { position:absolute;top:0px;left:0px;width:100%;height:100%;border:0;padding:0;margin:0;z-index:60;display:none; }
+.nivo-slice { display:block;position:absolute;z-index:50;height:100%; }
+.nivo-caption p {color:#c6c8cd;padding:0px;margin:0;line-height:1.4em;}
+.nivo-html-caption { text-indent:-9000px; }
+.nivo-directionNav a { position:absolute; top:45%; z-index:99; cursor:pointer; }
+.nivo-prevNav {left:0px;}
+.nivo-nextNav {right:0px;}
+.nivo-controlNav a {position:relative;z-index:99;cursor:pointer;}
+.nivo-controlNav a.active {font-weight:bold;}
+/*============================*/
+/*=== Custom Slider Styles ===*/
+/*============================*/
+#slider-wrapper { position:relative; }
+#slider {position:relative; width:1024px; height:655px; background:url(http://s2171.at1.pressdns.com/wp-content/uploads/loading.gif) no-repeat 50% 50%;}
+#slider img { width:1024px; height:655px; top:0px; left:0px; display:none; }
+#slider a {border:0;}
+.nivo-controlNav { position:absolute; left:40px; bottom:12px; }
+.nivo-controlNav a { display:block; width:11px; height:11px; background:url(http://s2171.at1.pressdns.com/wp-content/uploads/bullets1.png) no-repeat; text-indent:-9999px; border:0; margin-right:8px; float:left; }
+.nivo-controlNav a.active {background-position:0 -11px;}
+.nivo-directionNav a {display:block;width:30px;height:30px;background:url(images/arrows.png) no-repeat;text-indent:-9999px;border:0;}
+a.nivo-nextNav { background-position:-30px 0; right:15px; }
+a.nivo-prevNav {left:15px;}
+.nivo-caption h2 { font-size:25px; margin-bottom:10px; font-weight:normal; letter-spacing:0px; }
+.nivo-caption { text-shadow:none; font-size:14px; line-height:22px; font-family: Georgia, times, serif; font-style:italic; font-weight:400; text-align:right; color:#fff; position:absolute; bottom:9px; right:40px; z-index:999; }
+.nivo-caption a { color:#eee; text-decoration:none; z-index:999; }
+.nivo-caption a:hover, .nivo-caption a:focus { color:#fff; text-decoration:underline; }
+
+
+/* PAGE ELEMENTS 
+============================================================== */
+
+.top-image { position:relative; display:block; width:840px; height:277px; padding:30px 30px 0px 30px; background:#fff; }
+.small-map { display:block; width:260px; height:260px; border:5px solid #888; }
+
+.process-right { float:right; display:inline; width:460px; padding-bottom:15px; }
+#content .number img.alignnone { border:none; }
+
+
+/* PORTFOLIO PAGE 
+============================================================== */
+
+.portfolio-right { float:right; display:block; width:212px; margin-bottom:40px; }
+.portfolio-right p { font-size:12px; line-height:1.4em; }
+.work-divider { clear:both; display:block; width:944px; height:32px; border-top:4px double #ddd; margin-top:32px; margin-left:32px; }
+.portfolio-divider { clear:both; display:block; width:944px; height:32px; border-top:4px double #ddd; margin-top:32px; }
+.featured-thumb { float:left; margin-left:32px; }
+.featured-thumb img { -webkit-transition: all .3s ease-in-out; -moz-transition: all .3s ease-in-out; -o-transition: all .3s ease-in-out; -ms-transition: all .3s ease-in-out; transition: all .3s ease-in-out; opacity: 1; }
+.featured-thumb a:hover img, .featured-thumb a:focus img { filter:alpha(opacity=70); -moz-opacity:0.7; -khtml-opacity: 0.7; opacity: 0.7; }
+#portfolio-content .post .social-icons a { border-bottom:none; }
+ul.portfolio-nav { margin:0 0 30px 0; font-size:14px; color:#7391c7; text-transform:uppercase; padding:0px; display:block; width:80px; clear:both; text-align:center; }
+ul.portfolio-nav li { font-family: Arial, Helvetica, sans-serif; list-style:none; margin:0px; padding:0px; }
+#portfolio-content ul.portfolio-nav li a { text-decoration:none; border-bottom:none; }
+ul.portfolio-nav li.alignleft a { display:block; width:35px; height:35px; background:url(images/folio-arrows-left.png) bottom left no-repeat; text-indent:-3000px; }
+ul.portfolio-nav li.alignright a { display:block; width:35px; height:35px; background:url(images/folio-arrows-right.png) bottom left no-repeat; text-indent:-3000px; }
+ul.portfolio-nav li.alignleft a:hover, ul.portfolio-nav li.alignleft a:focus { background:url(images/folio-arrows-left.png) top left no-repeat; }
+ul.portfolio-nav li.alignright a:hover, ul.portfolio-nav li.alignright a:focus { background:url(images/folio-arrows-right.png) top left no-repeat; }
+.folio-title { line-height:30px; }
+
+
+/* POST ELEMENTS 
+============================================================== */
+
+#content .post { position:relative; margin-bottom:60px; }
+.date { margin-top:-10px; margin-bottom:25px; font-size:12px; }
+
+.info-box { diplay:block; float:right; width:180px; padding:20px 20px 10px 20px; background:#efefef; margin-left:30px; min-height:215px; -moz-border-radius: 4px; border-radius: 4px; margin-bottom:30px; }
+.info-box ul { margin: 0 0 18px 1.5em; }
+#content .post .info-box a { border-bottom:none; }
+#content .post .info-box a img:hover, #content .post .info-box a img:focus { filter:alpha(opacity=80); -moz-opacity:0.8; -khtml-opacity: 0.8; opacity: 0.8; }
+
+#content p.postmeta { padding-top:8px; border-top:1px solid #ddd; margin-top:45px; font-size:11px; clear:both; }
+
+.post a, .post a:link, .post a:visited { color:#7391c7; text-decoration:none; border-bottom:1px dotted #7391c7; font-weight:bold; }
+.post a:hover, .post a:focus, .post a:active { color:#222; border-bottom:1px solid #222; }
+
+.post li { line-height:1.3em; padding:0 0 7px 0; }
+#content img { max-width:664px; height:auto; }
+#content img.aligncenter {  }
+#content img.alignnone { display:block; border:1px solid #e9eae9; }
+#content img.alignleft {  }
+#content img.alignright {  }
+#content img.alignleft, #content img.alignright, #content img.aligncenter { margin-top:2px; margin-bottom: 6px; }
+
+p.single-meta { font-size:11px; line-height:1.4em; border:3px double #999; padding:7px 10px 8px 10px; background:#f9f9f9; margin-top:25px; }
+.index-meta { font-family: Arial, Helvetica, sans-serif; font-size:11px; }
+.comments-link { font-family: Arial, Helvetica, sans-serif; float:right; }
+.comments-link a, .index-meta a { text-decoration:none; }
+
+.pagenavi li { list-style:none; }
+ul.pagenavi { padding:0; margin:0; }
+#content ul.pagenavi li a:link, #content ul.pagenavi li a:visited  { font-size:32px; color:#222; text-transform:uppercase; }
+ul.nav-np { margin:30px 0px; font-size:15px; padding:10px; display:block; width:644px; border-top:4px double #ddd; border-bottom:4px double #ddd; background:#f9f9f9; clear:both; }
+ul.nav-np li { font-family: Arial, Helvetica, sans-serif; list-style:none; margin:0px; padding:0px; }
+ul.nav-np li a { text-decoration:none; }
+li.older { float:left; display:inline; }
+li.newer { float:right; display:inline; }
+
+.post a.more-link { padding:2px 10px 2px 10px; font-weight:bold; background:#7391c7; color:#fff; text-decoration:none; -moz-border-radius: 4px; border-radius: 4px; border:1px solid #6885b9; }
+.post a.more-link:hover, .post a.more-link:focus { background:#444; border:1px solid #000; }
+
+.addthis_toolbox { margin-top:25px; padding:8px 8px 4px 8px; border:4px double #eee; background:#f7f7f7; clear:both; }
+.post .addthis_toolbox a { border-bottom:none; }
+.post .addthis_toolbox a a.addthis_button_expanded { border-bottom:1px solid #ccc; }
+.post .addthis_toolbox a a.addthis_button_expanded:hover, .post .addthis_toolbox a a.addthis_button_expanded:focus { border-bottom:1px solid #999; }
+
+
+/* IMAGE GALLERY 
+============================================================== */
+
+#content .gallery-wrap { border:1px solid #ddd; background:#f9f9f9; margin-bottom:20px; padding-bottom:3px; }
+#content .gallery-wrap small { display:block; background:#999; color:#fff; padding-left:5px; }
+#content .gallery { margin:0; padding:4px 0 0 0; }
+#content .gallery a { border:none; margin:0; padding:0; }
+#content .gallery img { border:1px solid #ddd; margin:0; padding:0; }
+#content .gallery img:hover, #content .gallery img:focus { border:1px solid #999; filter:alpha(opacity=70); -moz-opacity:0.7; -khtml-opacity: 0.7; opacity: 0.7; }
+#content .gallery .gallery-item { margin:0; padding:0; }
+.gallery br { display:none; }
+.gallery:after { visibility: hidden; display: block; font-size: 0; content: " "; clear: both; height: 0; }
+
+
+/* SIDEBAR 
+============================================================== */
+
+#sidebar .widget { margin-bottom:32px; }
+#sidebar .widget ul li { margin-bottom:8px; line-height:1.3em; font-size:12px; }
+#sidebar ul { margin:0; }
+#sidebar ul li { list-style:none; }
+h2.widgettitle, h2.widgettitle a { font-size:17px; margin-bottom:10px; color:#222; }
+h2.widgettitle a.twitter_title_link:hover { -moz-opacity:1.0; -khtml-opacity: 1.0; opacity: 1.0; }
+.contact-feed { margin-top:8px; height:21px; }
+.feedlink { padding:8px; margin-bottom:25px; border:4px double #ddd; background:#f9f9f9; line-height:22px; }
+
+#sidebar .solsb { margin-top:10px; }
+#sidebar a { text-decoration:none; }
+#sidebar a:hover, #sidebar a:focus { color:#222; text-decoration:underline; }
+#sidebar .sidebar-block { margin-bottom:30px; }
+#sidebar .subpages ul { border-top: 1px solid #ddd; border-bottom:none; margin:0; }
+#sidebar .subpages ul li a, #sidebar .subpages ul li a:link, #sidebar .subpages ul li a:visited { display:block; margin:0px; padding: 9px 14px; font-size: 117%; line-height:1.3em; border-bottom:1px solid #ddd; text-decoration:none; }
+#sidebar .subpages ul li a:hover, #sidebar .subpages ul li a:focus { background:#f9f9f9; border-bottom:1px solid #ddd; color:#222; }
+#sidebar .subpages ul ul { border-top:none; border-bottom:none; }
+#sidebar .subpages ul ul li a:link, #sidebar .subpages ul ul li a:visited { font-size:90%; color:#222; padding-left:25px; background: url(http://www.theleygroup.com/wp-content/themes/theleygroup/images/green-bullet.jpg) 12px 13px no-repeat; margin-left:12px; }
+#sidebar .subpages ul ul li a:hover, #sidebar .subpages ul ul li a:focus { background: #f9f9f9; }
+#sidebar .subpages ul li.current_page_item a { background:#f9f9f9; color:#222; border-bottom:1px solid #ddd; }
+#sidebar .subpages ul li.current_page_item ul li a { color:#222; }
+#sidebar .subpages ul li.current-cat a { background:#f9f9f9; color:#222; border-bottom:1px solid #ddd; }
+#sidebar .subpages ul li ul li.current-cat a { color:#222; }
+
+#sidebar .sidebar-image { display:block; width:238px; height:150px; border:1px solid #ccc; background:#eee; margin-bottom:30px; }
+#sidebar .quote-author { line-height:1.2em; }
+.sb-connect { margin-top:20px; font-size:11px; height:90px; }
+#sidebar .address { margin-top:0px; }
+
+
+/* CONTACT PAGE 
+============================================================== */
+
+.contact-left { float:left; display:inline; width:212px; margin-left:32px; }
+.contact-right { margin-left:256px; border-left:4px double #ddd; padding-left:45px; }
+.contact-left, .contact-right  { font-size:12px; line-height:1.4em; }
+.post .contact-left a { border:none; }
+.contact-address { font-family: "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", sans-serif; font-weight: 300; font-size:16px; line-height:1.5em; }
+.contact-address strong { font-weight:normal; color:#222; }
+
+form.wpcf7-form { color:#666; }
+form.wpcf7-form input { color:#333; width:280px; margin:0; border:1px solid #e4e4e4; background:#f1f1f1; padding:6px 4px; -moz-border-radius: 4px; border-radius: 4px; }
+form.wpcf7-form textarea { color:#333; width:620px; margin:0; border:1px solid #e4e4e4; background:#f1f1f1; padding:6px 4px; -moz-border-radius: 4px; border-radius: 4px; }
+form.wpcf7-form input:hover, form.wpcf7-form textarea:hover, form.wpcf7-form input:focus, form.wpcf7-form textarea:focus, form.wpcf7-form input:active, form.wpcf7-form textarea:active { border:1px solid #999; }
+form.wpcf7-form input.wpcf7-submit { cursor:pointer; font-family: 'Droid Serif', Georgia, "Times New Roman", Times, serif; font-style:italic; font-weight:400; font-size:15px; color:#fff; height:30px; margin:5px 0 0 0; padding:4px 6px; border:1px solid #7391c7; background:#7391c7; line-height:1em; }
+form.wpcf7-form input.wpcf7-submit:hover, form.wpcf7-form input.wpcf7-submit:focus, form.wpcf7-form input.wpcf7-submit:active { color:#fff; background:#222; border:1px solid #222; }
+form.wpcf7-form p { margin-bottom:11px; }
+form.wpcf7-response-output { margin:0px; padding:0px; }
+
+
+/* COMMENTS 
+============================================================== */
+
+#comments { width: 623px; }
+#comments p a { color: #6D6D6D; }
+#comments p { margin: 10px 0 10px 0; }
+#comments-meta { background: #EBEBEB; border: 1px solid #CCCCCC; line-height: 1; width: 621px; height: 32px; float: left; margin: 0 20px 20px 0; }
+#comments-meta p { margin: 0; padding: 9px 10px 0 10px; }
+#comments ol li { list-style: none; }
+ol.commentlist { margin:0px; }
+ol.commentlist li { margin: 0 0 10px 0; padding: 0 0 20px 0; border-bottom: 1px solid #e6e2de; }
+ol.commentlist li.alt { margin: 0 0 10px 0; padding: 0 0 20px 0; border-bottom: 1px solid #e6e2de; }
+ol.commentlist li ul.children { list-style: none; text-indent: 0; padding-bottom:20px; }
+ol.commentlist li ul.children li { margin:20px 0 0 0; padding: 25px 0 20px 25px; }
+ol.commentlist li ul.children li.alt { border-bottom:none; padding: 25px 0 20px 25px; margin: 20px 0 0 0; }
+ol.commentlist li ul.children li.depth-2 { background:url(http://www.theleygroup.com/wp-content/themes/theleygroup/images/tan-trans.png) top left; border-left:1px solid #e6e2de; border-top:1px solid #e6e2de; border-bottom:1px solid #e6e2de; }
+ol.commentlist li ul.children li.depth-3 { background:url(http://www.theleygroup.com/wp-content/themes/theleygroup/images/tan-trans.png) top left; border-left:1px solid #e6e2de; border-top:1px solid #e6e2de; border-bottom:1px solid #e6e2de; }
+ol.commentlist li ul.children li.depth-4 { background:url(http://www.theleygroup.com/wp-content/themes/theleygroup/images/tan-trans.png) top left; border-left:1px solid #e6e2de; border-top:1px solid #e6e2de; border-bottom:1px solid #e6e2de; }
+ol.commentlist li ul.children li.depth-5 { background:url(http://www.theleygroup.com/wp-content/themes/theleygroup/images/tan-trans.png) top left; border-left:1px solid #e6e2de; border-top:1px solid #e6e2de; border-bottom:1px solid #e6e2de; }
+ol.commentlist li div.reply { margin: 20px 0 0 0; }
+ol.commentlist li div.reply a { cursor: pointer; font-size: 11px; width:50px; background:url(http://www.theleygroup.com/wp-content/themes/theleygroup/images/tan-trans.png) top left; text-align:center; padding:4px 6px; border:1px solid #e6e2de; text-decoration:none; }
+ol.commentlist li div.reply a:hover { background:#e6e2de; }
+.comment-info { margin-left:90px; }
+.comment-author, .vcard { font-size: 12px; font-weight: bold; }
+.comment-author a, .comment-meta a { color: #666; }
+.comment-meta { font-size: 10px; font-weight: normal; }
+.avatar { background:url(http://www.theleygroup.com/wp-content/themes/theleygroup/images/tan-trans.png) top left; border:1px solid #e6e2de; float: left; margin: 2px 30px 30px 0px; padding: 6px;}
+#respond { width: 100%; padding: 10px 0 0 0; }
+cite { font-size:15px; font-weight: bold; font-style:normal; }
+cite a { text-decoration:none; }
+.comment-meta a { color: #6D6D6D; text-decoration:none; }
+.cancel-comment-reply a { font-size:11px; }
+#author, #email, #url { width: 200px; margin-right: 10px;}
+#author, #email, #url, #comment { background: #FFFFFF; border: 1px solid #CCCCCC; padding: 6px 4px 6px 4px; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; color: #6D6D6D; }
+#comment { width: 96%; max-width: 500px; padding: 8px 10px 8px 10px; }
+input#submit { background: #888; border: none; color: #FFFFFF;cursor: pointer;width: 135px;height: 30px;text-align: center;}
+input#submit:hover { background: #222;color: #FFFFFF; }
+
+
+/* FOOTER 
+============================================================== */
+
+#footer { font-size:11px; line-height:1.4em; }
+#footer a, #footer-two a { color:#777; text-decoration:none; }
+#footer a:hover, #footer a:focus, #footer-two a:hover, #footer-two a:focus { text-decoration:underline; }
+.credits { float:right; }
+.affiliates { display:block; width:547px; height:57px; background:url(images/affiliates.png) top left no-repeat; float:right; margin-top:30px; }
+.top a { display:block; width:99px; height:13px; background:url(images/top.png) top left no-repeat; text-indent:-3000px; }
+.top a:hover, .top a:focus { background:url(images/top.png) bottom left no-repeat; }
